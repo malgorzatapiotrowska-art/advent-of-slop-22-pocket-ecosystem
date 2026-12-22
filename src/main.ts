@@ -299,7 +299,7 @@ const start = (): void => {
     sound.fall(depth);
     loopAt -= dt;
     if (loopAt <= 0) { loopAt = 0.5; drawLoop(here().sim.pools()); }
-    if (!hinted && time > 2.2) { hinted = true; tell(matchMedia('(pointer: coarse)').matches ? 'Pinch to fall into the dewdrop' : 'Scroll to fall into the dewdrop', 9); }
+    if (!hinted && time > 2.2) { hinted = true; tell(matchMedia('(pointer: coarse)').matches ? 'Tap the dewdrop to fall in' : 'Scroll up to fall into the dewdrop', 9); }
 
     if (real < 0.25 && ++frames > 50) {
       slow = Math.max(0, slow + (real > 0.026 ? 1 : -0.5));
