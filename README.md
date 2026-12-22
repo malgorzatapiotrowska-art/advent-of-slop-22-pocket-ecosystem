@@ -1,32 +1,27 @@
-# My Advent of AI Slop entry
+# Pocket ecosystem
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+A floating island of moss, mushrooms, snails and beetles. From its tallest mushroom hangs a dewdrop, and inside the
+dewdrop is another living island, with a dewdrop of its own. There is no last one, in either direction.
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+Made for day 22 of [Advent of AI Slop](https://advent-of-slop.quesma.com/day/22/).
 
-## Publishing
+- **Scroll or pinch** to fall in or climb out. **Drag** to look around. Arrow keys work too.
+- **Tap** the dewdrop to dive, the moss to water it, a mushroom for spores, a snail to startle it.
+- Each world holds 1000 units of matter. Soil feeds plants, plants feed snails, snails feed beetles, the dead feed the
+  mycelium, and the mycelium feeds the soil. The ring in the corner shows where it all is. The total never changes.
+- Add `?depth=5` to the address to start five worlds in.
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+## Sources
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+- [Advent of AI Slop template](https://github.com/QuesmaOrg/advent-of-slop-template)
+- [three.js](https://threejs.org/) (MIT)
+- [Averia Serif Libre](https://fontsource.org/fonts/averia-serif-libre) by Dan Sayers (OFL)
+- Inspired by [bkotrys's Pocket ecosystem](https://bkotrys.github.io/advent-of-slop-22-pocket-ecosystem/). No code or
+  images were taken from it.
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+All shapes, textures and sounds are made by the code. There are no image or audio files.
 
-## More
+## How it was made
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
-
-```sh
-pnpm install
-pnpm dev      # http://localhost:5173/
-pnpm build
-```
+Claude Opus 5.6 in Claude Code, from a short brief: look at bkotrys's entry, make it better, an infinite mycelium loop.
+Tokens used: not recorded, as the session does not show an exact count.
