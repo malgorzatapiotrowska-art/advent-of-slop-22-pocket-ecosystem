@@ -5,7 +5,7 @@ dewdrop is another living island, with a dewdrop of its own. There is no last on
 
 Made for day 22 of [Advent of AI Slop](https://advent-of-slop.quesma.com/day/22/).
 
-- **Scroll or pinch** to fall in or climb out. **Drag** to look around. Arrow keys work too.
+- **Scroll up** (or spread two fingers) to fall in, **scroll down** (or pinch) to climb out. **Drag** to look around. Arrow keys work too.
 - **Tap** the dewdrop to dive, the moss to water it, a mushroom for spores, a snail to startle it.
 - Each world holds 1000 units of matter. Soil feeds plants, plants feed snails, snails feed beetles, the dead feed the
   mycelium, and the mycelium feeds the soil. The ring in the corner shows where it all is. The total never changes.
